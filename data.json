@@ -1,8 +1,8 @@
 {
-  "updated_at": "November 30, 2026",
-  "updated_iso": "2026-11-30T21:45:57.480984+00:00",
-  "week_of": "2026-11-30",
-  "season": "Fall",
+  "updated_at": "December 07, 2026",
+  "updated_iso": "2026-12-07T22:14:30.903306+00:00",
+  "week_of": "2026-12-07",
+  "season": "Winter",
   "year": 2026,
   "geo": "US",
   "total_tracked": 20,
@@ -16,82 +16,6 @@
     "pinterest": 0.1
   },
   "styles": [
-    {
-      "name": "Barrel leg jeans",
-      "cat": "Bottoms",
-      "final_score": 32,
-      "weeks": [
-        32,
-        32,
-        32,
-        32
-      ],
-      "signals": {
-        "google": {
-          "score": 30,
-          "weight": 0.4,
-          "keyword": "barrel leg jeans"
-        },
-        "tiktok": {
-          "score": 0,
-          "weight": 0.3,
-          "hashtag": "#barreljeans"
-        },
-        "youtube": {
-          "score": 98,
-          "weight": 0.2,
-          "query": "barrel leg jeans outfit"
-        },
-        "pinterest": {
-          "score": 0,
-          "weight": 0.1,
-          "keyword": "barrel leg jeans"
-        }
-      },
-      "photo": "images/barrel-leg-jeans.jpg",
-      "insight": "",
-      "prev_rank": null,
-      "rank": 1,
-      "momentum_pct": 0.0
-    },
-    {
-      "name": "Sheer overlay dress",
-      "cat": "Dresses",
-      "final_score": 32,
-      "weeks": [
-        32,
-        32,
-        32,
-        32
-      ],
-      "signals": {
-        "google": {
-          "score": 30,
-          "weight": 0.4,
-          "keyword": "sheer overlay dress"
-        },
-        "tiktok": {
-          "score": 0,
-          "weight": 0.3,
-          "hashtag": "#sheerdress"
-        },
-        "youtube": {
-          "score": 98,
-          "weight": 0.2,
-          "query": "sheer dress outfit ideas"
-        },
-        "pinterest": {
-          "score": 0,
-          "weight": 0.1,
-          "keyword": "sheer overlay dress"
-        }
-      },
-      "photo": "images/sheer-overlay-dress.jpg",
-      "insight": "",
-      "prev_rank": null,
-      "rank": 2,
-      "momentum_pct": 0.0
-    },
     {
       "name": "Coquette aesthetic",
       "cat": "Aesthetic",
@@ -114,7 +38,7 @@
           "hashtag": "#coquetteaesthetic"
         },
         "youtube": {
-          "score": 98,
+          "score": 100,
           "weight": 0.2,
           "query": "coquette aesthetic outfit"
         },
@@ -127,7 +51,7 @@
       "photo": "images/coquette-aesthetic.jpg",
       "insight": "",
       "prev_rank": null,
-      "rank": 3,
+      "rank": 1,
       "momentum_pct": 0.0
     },
     {
@@ -152,7 +76,7 @@
           "hashtag": "#broderietop"
         },
         "youtube": {
-          "score": 98,
+          "score": 100,
           "weight": 0.2,
           "query": "broderie top outfit"
         },
@@ -165,18 +89,56 @@
       "photo": "images/broderie-top.jpg",
       "insight": "",
       "prev_rank": null,
-      "rank": 4,
+      "rank": 2,
+      "momentum_pct": 0.0
+    },
+    {
+      "name": "Sheer overlay dress",
+      "cat": "Dresses",
+      "final_score": 31,
+      "weeks": [
+        31,
+        31,
+        31,
+        31
+      ],
+      "signals": {
+        "google": {
+          "score": 30,
+          "weight": 0.4,
+          "keyword": "sheer overlay dress"
+        },
+        "tiktok": {
+          "score": 0,
+          "weight": 0.3,
+          "hashtag": "#sheerdress"
+        },
+        "youtube": {
+          "score": 96,
+          "weight": 0.2,
+          "query": "sheer dress outfit ideas"
+        },
+        "pinterest": {
+          "score": 0,
+          "weight": 0.1,
+          "keyword": "sheer overlay dress"
+        }
+      },
+      "photo": "images/sheer-overlay-dress.jpg",
+      "insight": "",
+      "prev_rank": null,
+      "rank": 3,
       "momentum_pct": 0.0
     },
     {
       "name": "Cargo wide leg",
       "cat": "Bottoms",
-      "final_score": 32,
+      "final_score": 31,
       "weeks": [
-        32,
-        32,
-        32,
-        32
+        31,
+        31,
+        31,
+        31
       ],
       "signals": {
         "google": {
@@ -190,7 +152,7 @@
           "hashtag": "#cargopants"
         },
         "youtube": {
-          "score": 100,
+          "score": 96,
           "weight": 0.2,
           "query": "cargo wide leg pants outfit"
         },
@@ -203,18 +165,56 @@
       "photo": "images/cargo-wide-leg.jpg",
       "insight": "",
       "prev_rank": null,
+      "rank": 4,
+      "momentum_pct": 0.0
+    },
+    {
+      "name": "Denim midi skirt",
+      "cat": "Bottoms",
+      "final_score": 31,
+      "weeks": [
+        31,
+        31,
+        31,
+        31
+      ],
+      "signals": {
+        "google": {
+          "score": 30,
+          "weight": 0.4,
+          "keyword": "denim midi skirt"
+        },
+        "tiktok": {
+          "score": 0,
+          "weight": 0.3,
+          "hashtag": "#denimmidiskirt"
+        },
+        "youtube": {
+          "score": 96,
+          "weight": 0.2,
+          "query": "denim midi skirt outfit"
+        },
+        "pinterest": {
+          "score": 0,
+          "weight": 0.1,
+          "keyword": "denim midi skirt"
+        }
+      },
+      "photo": "images/denim-midi-skirt.jpg",
+      "insight": "",
+      "prev_rank": null,
       "rank": 5,
       "momentum_pct": 0.0
     },
     {
       "name": "Ruched sundress",
       "cat": "Dresses",
-      "final_score": 32,
+      "final_score": 31,
       "weeks": [
-        32,
-        32,
-        32,
-        32
+        31,
+        31,
+        31,
+        31
       ],
       "signals": {
         "google": {
@@ -228,7 +228,7 @@
           "hashtag": "#rucheddress"
         },
         "youtube": {
-          "score": 98,
+          "score": 96,
           "weight": 0.2,
           "query": "ruched dress outfit"
         },
@@ -245,52 +245,90 @@
       "momentum_pct": 0.0
     },
     {
-      "name": "Denim midi skirt",
+      "name": "Barrel leg jeans",
       "cat": "Bottoms",
-      "final_score": 25,
-      "weeks": [
-        25,
-        25,
-        25,
-        25
-      ],
-      "signals": {
-        "google": {
-          "score": 30,
-          "weight": 0.4,
-          "keyword": "denim midi skirt"
-        },
-        "tiktok": {
-          "score": 0,
-          "weight": 0.3,
-          "hashtag": "#denimmidiskirt"
-        },
-        "youtube": {
-          "score": 65,
-          "weight": 0.2,
-          "query": "denim midi skirt outfit"
-        },
-        "pinterest": {
-          "score": 0,
-          "weight": 0.1,
-          "keyword": "denim midi skirt"
-        }
-      },
-      "photo": "images/denim-midi-skirt.jpg",
-      "insight": "",
-      "prev_rank": null,
-      "rank": 7,
-      "momentum_pct": 0.0
-    },
-    {
-      "name": "Tie-front top",
-      "cat": "Tops",
       "final_score": 23,
       "weeks": [
         23,
         23,
         23,
         23
+      ],
+      "signals": {
+        "google": {
+          "score": 30,
+          "weight": 0.4,
+          "keyword": "barrel leg jeans"
+        },
+        "tiktok": {
+          "score": 0,
+          "weight": 0.3,
+          "hashtag": "#barreljeans"
+        },
+        "youtube": {
+          "score": 53,
+          "weight": 0.2,
+          "query": "barrel leg jeans outfit"
+        },
+        "pinterest": {
+          "score": 0,
+          "weight": 0.1,
+          "keyword": "barrel leg jeans"
+        }
+      },
+      "photo": "images/barrel-leg-jeans.jpg",
+      "insight": "",
+      "prev_rank": null,
+      "rank": 7,
+      "momentum_pct": 0.0
+    },
+    {
+      "name": "Mary jane heel",
+      "cat": "Footwear",
+      "final_score": 21,
+      "weeks": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "signals": {
+        "google": {
+          "score": 30,
+          "weight": 0.4,
+          "keyword": "mary jane heels"
+        },
+        "tiktok": {
+          "score": 0,
+          "weight": 0.3,
+          "hashtag": "#maryjaneshoes"
+        },
+        "youtube": {
+          "score": 43,
+          "weight": 0.2,
+          "query": "mary jane heels outfit"
+        },
+        "pinterest": {
+          "score": 0,
+          "weight": 0.1,
+          "keyword": "mary jane heels"
+        }
+      },
+      "photo": "images/mary-jane-heel.jpg",
+      "insight": "",
+      "prev_rank": null,
+      "rank": 8,
+      "momentum_pct": 0.0
+    },
+    {
+      "name": "Tie-front top",
+      "cat": "Tops",
+      "final_score": 21,
+      "weeks": [
+        21,
+        21,
+        21,
+        21
       ],
       "signals": {
         "google": {
@@ -304,7 +342,7 @@
           "hashtag": "#tiefronttop"
         },
         "youtube": {
-          "score": 54,
+          "score": 43,
           "weight": 0.2,
           "query": "tie front top outfit"
         },
@@ -317,18 +355,18 @@
       "photo": "images/tie-front-top.jpg",
       "insight": "",
       "prev_rank": null,
-      "rank": 8,
+      "rank": 9,
       "momentum_pct": 0.0
     },
     {
       "name": "Maxi slip dress",
       "cat": "Dresses",
-      "final_score": 19,
+      "final_score": 18,
       "weeks": [
-        19,
-        19,
-        19,
-        19
+        18,
+        18,
+        18,
+        18
       ],
       "signals": {
         "google": {
@@ -342,7 +380,7 @@
           "hashtag": "#slipdress"
         },
         "youtube": {
-          "score": 33,
+          "score": 32,
           "weight": 0.2,
           "query": "maxi slip dress styling"
         },
@@ -355,12 +393,50 @@
       "photo": "images/maxi-slip-dress.jpg",
       "insight": "",
       "prev_rank": null,
-      "rank": 9,
+      "rank": 10,
       "momentum_pct": 0.0
     },
     {
-      "name": "Platform mule",
-      "cat": "Footwear",
+      "name": "Varsity jacket",
+      "cat": "Outerwear",
+      "final_score": 18,
+      "weeks": [
+        18,
+        18,
+        18,
+        18
+      ],
+      "signals": {
+        "google": {
+          "score": 30,
+          "weight": 0.4,
+          "keyword": "varsity jacket women"
+        },
+        "tiktok": {
+          "score": 0,
+          "weight": 0.3,
+          "hashtag": "#varsityjacket"
+        },
+        "youtube": {
+          "score": 32,
+          "weight": 0.2,
+          "query": "varsity jacket outfit women"
+        },
+        "pinterest": {
+          "score": 0,
+          "weight": 0.1,
+          "keyword": "varsity jacket women"
+        }
+      },
+      "photo": "images/varsity-jacket.jpg",
+      "insight": "",
+      "prev_rank": null,
+      "rank": 11,
+      "momentum_pct": 0.0
+    },
+    {
+      "name": "Butter yellow set",
+      "cat": "Aesthetic",
       "final_score": 16,
       "weeks": [
         16,
@@ -372,28 +448,66 @@
         "google": {
           "score": 30,
           "weight": 0.4,
-          "keyword": "platform mule shoes"
+          "keyword": "butter yellow matching set"
         },
         "tiktok": {
           "score": 0,
           "weight": 0.3,
-          "hashtag": "#platformmules"
+          "hashtag": "#butteryellow"
         },
         "youtube": {
-          "score": 22,
+          "score": 21,
           "weight": 0.2,
-          "query": "platform mules outfit"
+          "query": "butter yellow set outfit"
         },
         "pinterest": {
           "score": 0,
           "weight": 0.1,
-          "keyword": "platform mule shoes"
+          "keyword": "butter yellow matching set"
         }
       },
-      "photo": "images/platform-mule.jpg",
+      "photo": "images/butter-yellow-set.jpg",
       "insight": "",
       "prev_rank": null,
-      "rank": 10,
+      "rank": 12,
+      "momentum_pct": 0.0
+    },
+    {
+      "name": "Lace trim cami",
+      "cat": "Tops",
+      "final_score": 16,
+      "weeks": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "signals": {
+        "google": {
+          "score": 30,
+          "weight": 0.4,
+          "keyword": "lace trim camisole"
+        },
+        "tiktok": {
+          "score": 0,
+          "weight": 0.3,
+          "hashtag": "#lacecami"
+        },
+        "youtube": {
+          "score": 21,
+          "weight": 0.2,
+          "query": "lace cami outfit ideas"
+        },
+        "pinterest": {
+          "score": 0,
+          "weight": 0.1,
+          "keyword": "lace trim camisole"
+        }
+      },
+      "photo": "images/lace-trim-cami.jpg",
+      "insight": "",
+      "prev_rank": null,
+      "rank": 13,
       "momentum_pct": 0.0
     },
     {
@@ -418,7 +532,7 @@
           "hashtag": "#oversizedblazer"
         },
         "youtube": {
-          "score": 22,
+          "score": 21,
           "weight": 0.2,
           "query": "oversized blazer outfit women"
         },
@@ -431,7 +545,45 @@
       "photo": "images/oversized-blazer.jpg",
       "insight": "",
       "prev_rank": null,
-      "rank": 11,
+      "rank": 14,
+      "momentum_pct": 0.0
+    },
+    {
+      "name": "Linen wide trousers",
+      "cat": "Bottoms",
+      "final_score": 14,
+      "weeks": [
+        14,
+        14,
+        14,
+        14
+      ],
+      "signals": {
+        "google": {
+          "score": 30,
+          "weight": 0.4,
+          "keyword": "linen wide leg pants"
+        },
+        "tiktok": {
+          "score": 0,
+          "weight": 0.3,
+          "hashtag": "#linentrousers"
+        },
+        "youtube": {
+          "score": 11,
+          "weight": 0.2,
+          "query": "linen trousers outfit spring"
+        },
+        "pinterest": {
+          "score": 0,
+          "weight": 0.1,
+          "keyword": "linen wide leg pants"
+        }
+      },
+      "photo": "images/linen-wide-trousers.jpg",
+      "insight": "",
+      "prev_rank": null,
+      "rank": 15,
       "momentum_pct": 0.0
     },
     {
@@ -469,208 +621,18 @@
       "photo": "images/ballet-flat.jpg",
       "insight": "",
       "prev_rank": null,
-      "rank": 12,
-      "momentum_pct": 0.0
-    },
-    {
-      "name": "Varsity jacket",
-      "cat": "Outerwear",
-      "final_score": 14,
-      "weeks": [
-        14,
-        14,
-        14,
-        14
-      ],
-      "signals": {
-        "google": {
-          "score": 30,
-          "weight": 0.4,
-          "keyword": "varsity jacket women"
-        },
-        "tiktok": {
-          "score": 0,
-          "weight": 0.3,
-          "hashtag": "#varsityjacket"
-        },
-        "youtube": {
-          "score": 11,
-          "weight": 0.2,
-          "query": "varsity jacket outfit women"
-        },
-        "pinterest": {
-          "score": 0,
-          "weight": 0.1,
-          "keyword": "varsity jacket women"
-        }
-      },
-      "photo": "images/varsity-jacket.jpg",
-      "insight": "",
-      "prev_rank": null,
-      "rank": 13,
-      "momentum_pct": 0.0
-    },
-    {
-      "name": "Butter yellow set",
-      "cat": "Aesthetic",
-      "final_score": 14,
-      "weeks": [
-        14,
-        14,
-        14,
-        14
-      ],
-      "signals": {
-        "google": {
-          "score": 30,
-          "weight": 0.4,
-          "keyword": "butter yellow matching set"
-        },
-        "tiktok": {
-          "score": 0,
-          "weight": 0.3,
-          "hashtag": "#butteryellow"
-        },
-        "youtube": {
-          "score": 11,
-          "weight": 0.2,
-          "query": "butter yellow set outfit"
-        },
-        "pinterest": {
-          "score": 0,
-          "weight": 0.1,
-          "keyword": "butter yellow matching set"
-        }
-      },
-      "photo": "images/butter-yellow-set.jpg",
-      "insight": "",
-      "prev_rank": null,
-      "rank": 14,
-      "momentum_pct": 0.0
-    },
-    {
-      "name": "Trench coat",
-      "cat": "Outerwear",
-      "final_score": 14,
-      "weeks": [
-        14,
-        14,
-        14,
-        14
-      ],
-      "signals": {
-        "google": {
-          "score": 30,
-          "weight": 0.4,
-          "keyword": "trench coat women spring"
-        },
-        "tiktok": {
-          "score": 0,
-          "weight": 0.3,
-          "hashtag": "#trenchcoat"
-        },
-        "youtube": {
-          "score": 11,
-          "weight": 0.2,
-          "query": "trench coat outfit spring"
-        },
-        "pinterest": {
-          "score": 0,
-          "weight": 0.1,
-          "keyword": "trench coat women spring"
-        }
-      },
-      "photo": "images/trench-coat.jpg",
-      "insight": "",
-      "prev_rank": null,
-      "rank": 15,
-      "momentum_pct": 0.0
-    },
-    {
-      "name": "Linen wide trousers",
-      "cat": "Bottoms",
-      "final_score": 12,
-      "weeks": [
-        12,
-        12,
-        12,
-        12
-      ],
-      "signals": {
-        "google": {
-          "score": 30,
-          "weight": 0.4,
-          "keyword": "linen wide leg pants"
-        },
-        "tiktok": {
-          "score": 0,
-          "weight": 0.3,
-          "hashtag": "#linentrousers"
-        },
-        "youtube": {
-          "score": 0,
-          "weight": 0.2,
-          "query": "linen trousers outfit spring"
-        },
-        "pinterest": {
-          "score": 0,
-          "weight": 0.1,
-          "keyword": "linen wide leg pants"
-        }
-      },
-      "photo": "images/linen-wide-trousers.jpg",
-      "insight": "",
-      "prev_rank": null,
       "rank": 16,
-      "momentum_pct": 0.0
-    },
-    {
-      "name": "Lace trim cami",
-      "cat": "Tops",
-      "final_score": 12,
-      "weeks": [
-        12,
-        12,
-        12,
-        12
-      ],
-      "signals": {
-        "google": {
-          "score": 30,
-          "weight": 0.4,
-          "keyword": "lace trim camisole"
-        },
-        "tiktok": {
-          "score": 0,
-          "weight": 0.3,
-          "hashtag": "#lacecami"
-        },
-        "youtube": {
-          "score": 0,
-          "weight": 0.2,
-          "query": "lace cami outfit ideas"
-        },
-        "pinterest": {
-          "score": 0,
-          "weight": 0.1,
-          "keyword": "lace trim camisole"
-        }
-      },
-      "photo": "images/lace-trim-cami.jpg",
-      "insight": "",
-      "prev_rank": null,
-      "rank": 17,
       "momentum_pct": 0.0
     },
     {
       "name": "Bubble hem skirt",
       "cat": "Dresses",
-      "final_score": 12,
+      "final_score": 14,
       "weeks": [
-        12,
-        12,
-        12,
-        12
+        14,
+        14,
+        14,
+        14
       ],
       "signals": {
         "google": {
@@ -684,7 +646,7 @@
           "hashtag": "#bubbleskirt"
         },
         "youtube": {
-          "score": 0,
+          "score": 11,
           "weight": 0.2,
           "query": "bubble skirt outfit 2026"
         },
@@ -697,11 +659,11 @@
       "photo": "images/bubble-hem-skirt.jpg",
       "insight": "",
       "prev_rank": null,
-      "rank": 18,
+      "rank": 17,
       "momentum_pct": 0.0
     },
     {
-      "name": "Mary jane heel",
+      "name": "Platform mule",
       "cat": "Footwear",
       "final_score": 12,
       "weeks": [
@@ -714,25 +676,63 @@
         "google": {
           "score": 30,
           "weight": 0.4,
-          "keyword": "mary jane heels"
+          "keyword": "platform mule shoes"
         },
         "tiktok": {
           "score": 0,
           "weight": 0.3,
-          "hashtag": "#maryjaneshoes"
+          "hashtag": "#platformmules"
         },
         "youtube": {
           "score": 0,
           "weight": 0.2,
-          "query": "mary jane heels outfit"
+          "query": "platform mules outfit"
         },
         "pinterest": {
           "score": 0,
           "weight": 0.1,
-          "keyword": "mary jane heels"
+          "keyword": "platform mule shoes"
         }
       },
-      "photo": "images/mary-jane-heel.jpg",
+      "photo": "images/platform-mule.jpg",
+      "insight": "",
+      "prev_rank": null,
+      "rank": 18,
+      "momentum_pct": 0.0
+    },
+    {
+      "name": "Trench coat",
+      "cat": "Outerwear",
+      "final_score": 12,
+      "weeks": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "signals": {
+        "google": {
+          "score": 30,
+          "weight": 0.4,
+          "keyword": "trench coat women spring"
+        },
+        "tiktok": {
+          "score": 0,
+          "weight": 0.3,
+          "hashtag": "#trenchcoat"
+        },
+        "youtube": {
+          "score": 0,
+          "weight": 0.2,
+          "query": "trench coat outfit spring"
+        },
+        "pinterest": {
+          "score": 0,
+          "weight": 0.1,
+          "keyword": "trench coat women spring"
+        }
+      },
+      "photo": "images/trench-coat.jpg",
       "insight": "",
       "prev_rank": null,
       "rank": 19,
